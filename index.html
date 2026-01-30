@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+            color:white;
+            text-shadow:2px 2px 5px black;
+            text-decoration: underline wavy 2px;
+            line-height: 40px;
+            text-transform: capitalize;
+            text-align: center;
+            background-color: aqua;
+            background-image: url("https://media.istockphoto.com/id/2203082675/photo/green-mountains-against-in-clouds-sky.jpg?s=612x612&w=0&k=20&c=Wj_D7w1IdcX7qJFQYOxq3hJPfjvwLLidiVjvD8Zs7MY=");
+            background-repeat: no-repeat;
+            background-size: 100%;
+            background-attachment: fixed;
+        
+        }
+        ol{
+
+            text-decoration: line-through wavy  palevioletred;
+            text-transform: uppercase;
+        }
+        .mar{
+            border: 2px solid purple;
+            width:800px;
+            height: 100px;
+            margin-left: 200px;
+            margin-bottom: 100px;
+            margin-top: 20px;
+
+        }
+        .pad{
+            border: 2px groove green;
+            width: 800px;
+            height: 100px;
+            margin-left: 200px;
+            margin-bottom:px;
+            padding: 20px;
+            padding-top: 20px;
+            outline:5px inset orange ;
+        }
+        .hov{
+            border: 2px solid coral;
+            width:500px;
+            height:100px;
+            margin-bottom: 100px;
+            margin-left: 300px;
+            
+        }
+        .sudo{
+            border: 2px solid brown;
+            width:500px;
+            height: 100px;
+            margin-left: 300px;
+
+        }
+       .hov:hover{
+        background-color: aqua;
+       }
+       .sudo:active{
+        background-color: yellow;
+        outline: 10px inherit palevioletred;
+       }
+       h1{
+        border: 2px solid olive;
+        width:500px;
+        height: 100px;
+        margin-left: 400px;
+       }
+    h1:nth-child(even){
+        background-color: navajowhite;
+    
+    }
+    p{
+        display: inline;
+    }
+    a{
+        display: block;
+    }
+    h5{
+        border: 2px solid salmon;
+        width:500px;
+        height:100px;
+        margin-left: 400px;
+        visibility: hidden;
+    }
+    h4{
+        border: 2px solid black;
+        width:500px;
+        height:100px;
+        margin-left:400px ;
+    }
+    .rel{
+        border: 2px solid yellowgreen;
+        width: 800px;
+        height: 100px;
+        position: relative;
+        left: 300px;
+        
+    }
+    .stricky{
+        border: 4px solid black;
+        width: 1000px;
+        height: 100px;
+        position: sticky;
+        bottom: 0px;
+    }
+    .fixed{
+        border: 2px solid black;
+        
+        position:fixe ;
+        bottom:100px;
+        left: 50px;
+    
+    }
+    h6{
+        border: 2px solid black;
+        width: 300px;
+        height: 100px;
+        background-color: lawngreen;
+        
+    
+        
+        
+    }
+.bo{
+    border: 2px solid skyblue;
+    width: 300px;
+    height: 100px;
+    clear: both;
+}
+.flex{
+    background-color: aqua;
+    width: 1400px;
+    height: 700px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+}
+
+
+
+
+    
+    </style>
+</head>
+<body>
+<h3 style="text-decoration: line-through  green;
+text-transform: uppercase;">
+welcome to animals world
+</h3>
+<p style="border: 5px groove red; border-radius: 30px;"
+>
+ The animals is the hero of the jungle....
+<br>
+ the lion is the king of jungle.
+</p>
+
+<pre>
+The peacock is the beautiful bird in the jungle..
+The parrot is the beautiful nose have a bird..
+</pre>
+
+
+
+<a href="https://kids.nationalgeographic.com/animals"> <img src="data:image/jpeg;base64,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" ,width=80>
+ </a>
+<ol>
+orange <br>
+apple <br>
+mango<br>
+</ol>
+<p>
+    Elephants are the largest living land animals. Three living species are currently recognised: the African bush elephant, the African forest elephant, and the Asian elephant. They are the only surviving members of the family Elephantidae and the order Proboscidea; extinct relatives include mammoths and mastodons.
+
+</p>
+<P>Peafowl is a common name for two bird species of the genus Pavo and one species of the closely related genus Afropavo within the tribe Pavonini of the family Phasianidae. Male peafowl are referred to as peacocks, and female peafowl are referred to as peahens.</P>
+<p>Parrots, also known as psittacines, are birds with a strong curved beak, upright stance, and clawed feet. They are classified in four families that contain roughly 410 species in 101 genera, found mostly in tropical and subtropical regions.</p>
+<h1 class="mar">margin</h1>
+<h1 class="pad">padding outline</h1><hr>
+<div>
+    <h1 class="hov">hover-psuodo clases</h1>
+    <h2 class="sudo">active_seudo classes</h2>
+</div>
+<div class=nth>
+    <h1>nth-child()s</h1>
+    <h1>red</h1>
+    <h1>pink</h1>
+    <h1>voilet</h1>
+    <h1>psuedo class over</h1><hr>
+
+</div>
+<h2>display inline</h2>
+<div>
+<p>diplay-inline</p>
+<p>dipaly-inline1</p>
+<p>display inline2</p>
+</div>
+<h2>display block</h2>
+<div>
+    <a href="">display block1</a>
+    <a href="">display block2</a>
+    <a href="">display block3</a>
+</div>
+<h2>visibilityhidden and display-none</h2>
+<h5>visibilityhiden1</h5>
+<h4>visibilityhidden2</h4><hr>
+<h2>positions;</h2>
+<p class="rel">positions-relative</p><br>
+<p class="stricky">position-stricky</p><br>
+<p class="fixed">position-fixed</p><hr>
+
+<h2>float-left-right</h2>
+<div class="flex">
+
+
+
+<h6>float</h6>
+<h6>float1</h6>
+<h6>float1</h6>
+
+<h6 class="bo">clear-both</h6>
+</div>
+
+</div>
+</body>
+</html>
